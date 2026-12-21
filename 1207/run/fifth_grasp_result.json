@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-07T20:26:45.821240+08:00",
+  "attempt": "fifth_grasp_after_usb_reconnect",
+  "result": "bag_lifted_clear_of_cylinder",
+  "usb_verified": true,
+  "usb_devices": {
+    "arm": "/dev/ttyACM1",
+    "global_camera": "/dev/video2",
+    "wrist_camera": "/dev/video4"
+  },
+  "usb_settings_check": "fifth_after_usb/settings.json",
+  "approach_shoulder_goal": 1915,
+  "gripper_goal": 1745,
+  "holding_torque_enabled": true,
+  "latest_inspection": "fifth_final/inspection.json",
+  "operator_confirmation": "已完全离开，夹持稳定",
+  "hand_clearance_confirmation": "已放稳，手已完全撤离",
+  "hand_clearance_inspection": "fifth_ready_after_hand_clear/inspection.json",
+  "method": "place_open_lower_close_lift",
+  "place_shoulder_goals": [
+    1806,
+    1836,
+    1866
+  ],
+  "approach_shoulder_goals": [
+    1896,
+    1915
+  ],
+  "lift_shoulder_goals": [
+    1885,
+    1855,
+    1825,
+    1795,
+    1776
+  ],
+  "hold_check": "fifth_hold_verification.json",
+  "final_inspection": "fifth_final/inspection.json",
+  "closure_record": "gripper_resecure_20261207_202351.json",
+  "autonomous_visual_grasp": false
+}

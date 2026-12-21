@@ -1,0 +1,174 @@
+{
+  "samples": [
+    {
+      "t": 0.002580454995040782,
+      "position": 2005,
+      "goal": 1999,
+      "lag": 6,
+      "current_raw": 0
+    },
+    {
+      "t": 0.10636005400010617,
+      "position": 2003,
+      "goal": 1995,
+      "lag": 8,
+      "current_raw": 1
+    },
+    {
+      "t": 0.21012790800159564,
+      "position": 2000,
+      "goal": 1991,
+      "lag": 9,
+      "current_raw": 1
+    },
+    {
+      "t": 0.313671465999505,
+      "position": 1995,
+      "goal": 1987,
+      "lag": 8,
+      "current_raw": 1
+    },
+    {
+      "t": 0.4175277379981708,
+      "position": 1993,
+      "goal": 1983,
+      "lag": 10,
+      "current_raw": 1
+    },
+    {
+      "t": 0.5236052019972703,
+      "position": 1988,
+      "goal": 1979,
+      "lag": 9,
+      "current_raw": 1
+    },
+    {
+      "t": 0.6273174629968707,
+      "position": 1985,
+      "goal": 1975,
+      "lag": 10,
+      "current_raw": 1
+    },
+    {
+      "t": 0.730920492002042,
+      "position": 1981,
+      "goal": 1971,
+      "lag": 10,
+      "current_raw": 1
+    },
+    {
+      "t": 0.8344665600016015,
+      "position": 1977,
+      "goal": 1967,
+      "lag": 10,
+      "current_raw": 1
+    },
+    {
+      "t": 0.9382152589969337,
+      "position": 1976,
+      "goal": 1963,
+      "lag": 13,
+      "current_raw": 0
+    },
+    {
+      "t": 1.0417487300001085,
+      "position": 1970,
+      "goal": 1959,
+      "lag": 11,
+      "current_raw": 2
+    },
+    {
+      "t": 1.1453072750009596,
+      "position": 1966,
+      "goal": 1955,
+      "lag": 11,
+      "current_raw": 1
+    },
+    {
+      "t": 1.2491737129967078,
+      "position": 1964,
+      "goal": 1951,
+      "lag": 13,
+      "current_raw": 2
+    },
+    {
+      "t": 1.3529161970000132,
+      "position": 1959,
+      "goal": 1947,
+      "lag": 12,
+      "current_raw": 2
+    },
+    {
+      "t": 1.4569512429952738,
+      "position": 1957,
+      "goal": 1943,
+      "lag": 14,
+      "current_raw": 2
+    },
+    {
+      "t": 1.5605426609981805,
+      "position": 1953,
+      "goal": 1939,
+      "lag": 14,
+      "current_raw": 2
+    },
+    {
+      "t": 1.6640878219986917,
+      "position": 1950,
+      "goal": 1935,
+      "lag": 15,
+      "current_raw": 2
+    },
+    {
+      "t": 1.7681150150019675,
+      "position": 1946,
+      "goal": 1931,
+      "lag": 15,
+      "current_raw": 2
+    },
+    {
+      "t": 1.8717233999996097,
+      "position": 1943,
+      "goal": 1927,
+      "lag": 16,
+      "current_raw": 2
+    },
+    {
+      "t": 1.9756394779979018,
+      "position": 1941,
+      "goal": 1923,
+      "lag": 18,
+      "current_raw": 3
+    },
+    {
+      "t": 2.079335449001519,
+      "position": 1936,
+      "goal": 1919,
+      "lag": 17,
+      "current_raw": 4
+    }
+  ],
+  "lift_verified": false,
+  "before": {
+    "shoulder_pan": 2194,
+    "shoulder_lift": 1912,
+    "elbow_flex": 2171,
+    "wrist_flex": 2880,
+    "wrist_roll": 2073,
+    "gripper": 2005
+  },
+  "previous_torque_limit": 150,
+  "additional_closure_limit_ticks": 80,
+  "result": "bounded_additional_closure_complete",
+  "final_goal": 1919,
+  "after": {
+    "shoulder_pan": 2194,
+    "shoulder_lift": 1912,
+    "elbow_flex": 2171,
+    "wrist_flex": 2876,
+    "wrist_roll": 2073,
+    "gripper": 1935
+  },
+  "final_current_raw": 3,
+  "final_load_raw": 76
+}

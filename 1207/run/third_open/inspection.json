@@ -1,0 +1,100 @@
+{
+  "timestamp": "2026-12-07T12:02:31.239469+00:00",
+  "motor_writes": false,
+  "cameras": {
+    "global": {
+      "device": "/dev/v4l/by-id/usb-DE475C4A_P050303_SN0002_2K_USB_Camera_DE475C4A_P050303_SN0002-video-index0",
+      "image": "1207/run/third_open/global.jpg"
+    },
+    "wrist": {
+      "device": "/dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._USB2.0_CAM1_USB2.0_CAM1-video-index0",
+      "image": "1207/run/third_open/wrist.jpg"
+    }
+  },
+  "motors": {
+    "shoulder_pan": {
+      "id": 1,
+      "model": 777,
+      "range_min": 761,
+      "range_max": 3437,
+      "homing_offset": 340,
+      "torque_enabled": 1,
+      "position": 2195,
+      "voltage_raw": 123,
+      "temperature": 30,
+      "status": 0,
+      "within_stored_limits": true
+    },
+    "shoulder_lift": {
+      "id": 2,
+      "model": 777,
+      "range_min": 839,
+      "range_max": 2979,
+      "homing_offset": -931,
+      "torque_enabled": 1,
+      "position": 1868,
+      "voltage_raw": 123,
+      "temperature": 40,
+      "status": 0,
+      "within_stored_limits": true
+    },
+    "elbow_flex": {
+      "id": 3,
+      "model": 777,
+      "range_min": 995,
+      "range_max": 3163,
+      "homing_offset": 901,
+      "torque_enabled": 1,
+      "position": 2175,
+      "voltage_raw": 124,
+      "temperature": 32,
+      "status": 0,
+      "within_stored_limits": true
+    },
+    "wrist_flex": {
+      "id": 4,
+      "model": 777,
+      "range_min": 923,
+      "range_max": 3093,
+      "homing_offset": -1492,
+      "torque_enabled": 1,
+      "position": 2882,
+      "voltage_raw": 124,
+      "temperature": 31,
+      "status": 0,
+      "within_stored_limits": true
+    },
+    "wrist_roll": {
+      "id": 5,
+      "model": 777,
+      "range_min": 0,
+      "range_max": 4095,
+      "homing_offset": 1337,
+      "torque_enabled": 1,
+      "position": 2074,
+      "voltage_raw": 124,
+      "temperature": 30,
+      "status": 0,
+      "within_stored_limits": true
+    },
+    "gripper": {
+      "id": 6,
+      "model": 777,
+      "range_min": 1725,
+      "range_max": 3186,
+      "homing_offset": -193,
+      "torque_enabled": 1,
+      "position": 2302,
+      "voltage_raw": 123,
+      "temperature": 40,
+      "status": 0,
+      "within_stored_limits": true
+    }
+  },
+  "matching_calibration_files": [
+    "1207/calibration/so101_5B61033325.json"
+  ],
+  "joints_outside_stored_limits": [],
+  "motion_authorized_by_this_check": false,
+  "grasp_executed": false
+}

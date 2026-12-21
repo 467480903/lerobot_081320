@@ -1,0 +1,24 @@
+{
+  "from_time": 56.8,
+  "to_time": 55.0,
+  "start": {
+    "shoulder_pan": 2193,
+    "shoulder_lift": 1964,
+    "elbow_flex": 2165,
+    "wrist_flex": 2882,
+    "wrist_roll": 2074
+  },
+  "end": {
+    "shoulder_pan": 2193,
+    "shoulder_lift": 1827,
+    "elbow_flex": 2158,
+    "wrist_flex": 2969,
+    "wrist_roll": 2074
+  },
+  "steps": 223,
+  "minimum_duration_s": 11.15,
+  "max_step_ticks": 1,
+  "gripper_target_unchanged": true,
+  "executed": false,
+  "error": "Arm following error exceeded 35 ticks"
+}

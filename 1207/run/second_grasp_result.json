@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-12-07T19:59:15.445453+08:00",
+  "attempt": "second_grasp_with_deeper_retry",
+  "result": "bag_lifted_clear_of_cylinder",
+  "operator_confirmation": "已完全离开，夹持稳定",
+  "method": "reopen_lower_close_then_lift",
+  "approach_shoulder_goal": 1915,
+  "gripper_goal": 1762,
+  "lift_shoulder_goal": 1776,
+  "holding_torque_enabled": true,
+  "hold_check": "deeper_retry_hold_verification.json",
+  "final_inspection": "deeper_retry_final/inspection.json",
+  "closure_record": "gripper_resecure_20261207_195556.json",
+  "autonomous_visual_grasp": false
+}

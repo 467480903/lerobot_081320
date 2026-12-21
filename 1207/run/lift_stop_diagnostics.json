@@ -1,0 +1,80 @@
+{
+  "shoulder_pan": {
+    "Goal_Position": 2194,
+    "Present_Position": 2194,
+    "Present_Current": 0,
+    "Present_Load": 0,
+    "Present_Velocity": 0,
+    "Torque_Limit": 1000,
+    "Max_Torque_Limit": 1000,
+    "Goal_Velocity": 30,
+    "Acceleration": 5,
+    "Status": 0,
+    "Moving": 0
+  },
+  "shoulder_lift": {
+    "Goal_Position": 1910,
+    "Present_Position": 1912,
+    "Present_Current": 0,
+    "Present_Load": 20,
+    "Present_Velocity": 0,
+    "Torque_Limit": 1000,
+    "Max_Torque_Limit": 1000,
+    "Goal_Velocity": 30,
+    "Acceleration": 5,
+    "Status": 0,
+    "Moving": 0
+  },
+  "elbow_flex": {
+    "Goal_Position": 2167,
+    "Present_Position": 2171,
+    "Present_Current": 1,
+    "Present_Load": 28,
+    "Present_Velocity": 0,
+    "Torque_Limit": 1000,
+    "Max_Torque_Limit": 1000,
+    "Goal_Velocity": 30,
+    "Acceleration": 5,
+    "Status": 0,
+    "Moving": 0
+  },
+  "wrist_flex": {
+    "Goal_Position": 2880,
+    "Present_Position": 2880,
+    "Present_Current": 0,
+    "Present_Load": 0,
+    "Present_Velocity": 0,
+    "Torque_Limit": 1000,
+    "Max_Torque_Limit": 1000,
+    "Goal_Velocity": 30,
+    "Acceleration": 5,
+    "Status": 0,
+    "Moving": 0
+  },
+  "wrist_roll": {
+    "Goal_Position": 2073,
+    "Present_Position": 2073,
+    "Present_Current": 0,
+    "Present_Load": 0,
+    "Present_Velocity": 0,
+    "Torque_Limit": 1000,
+    "Max_Torque_Limit": 1000,
+    "Goal_Velocity": 30,
+    "Acceleration": 5,
+    "Status": 0,
+    "Moving": 0
+  },
+  "gripper": {
+    "Goal_Position": 1999,
+    "Present_Position": 2005,
+    "Present_Current": 1,
+    "Present_Load": 36,
+    "Present_Velocity": 0,
+    "Torque_Limit": 150,
+    "Max_Torque_Limit": 500,
+    "Goal_Velocity": 50,
+    "Acceleration": 5,
+    "Status": 0,
+    "Moving": 0
+  }
+}

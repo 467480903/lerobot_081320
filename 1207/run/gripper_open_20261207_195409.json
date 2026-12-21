@@ -1,0 +1,7 @@
+{
+  "completed": false,
+  "samples": [],
+  "intent": "open_for_manual_bag_reset",
+  "reference_inspection": "1207/run/deeper_retry_before/inspection.json",
+  "error": "Invalid opening range"
+}

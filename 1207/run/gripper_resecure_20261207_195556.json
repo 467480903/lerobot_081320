@@ -1,0 +1,1065 @@
+{
+  "samples": [
+    {
+      "t": 0.0027701060025719926,
+      "position": 2302,
+      "goal": 2306,
+      "lag": -4,
+      "current_raw": 1
+    },
+    {
+      "t": 0.10615306100226007,
+      "position": 2302,
+      "goal": 2302,
+      "lag": 0,
+      "current_raw": 0
+    },
+    {
+      "t": 0.20974196199676953,
+      "position": 2302,
+      "goal": 2298,
+      "lag": 4,
+      "current_raw": 0
+    },
+    {
+      "t": 0.3134756989966263,
+      "position": 2298,
+      "goal": 2294,
+      "lag": 4,
+      "current_raw": 1
+    },
+    {
+      "t": 0.4168424640010926,
+      "position": 2294,
+      "goal": 2290,
+      "lag": 4,
+      "current_raw": 0
+    },
+    {
+      "t": 0.5204598080017604,
+      "position": 2290,
+      "goal": 2286,
+      "lag": 4,
+      "current_raw": 1
+    },
+    {
+      "t": 0.6239160170007381,
+      "position": 2286,
+      "goal": 2282,
+      "lag": 4,
+      "current_raw": 0
+    },
+    {
+      "t": 0.7277383249966078,
+      "position": 2282,
+      "goal": 2278,
+      "lag": 4,
+      "current_raw": 0
+    },
+    {
+      "t": 0.8313434360024985,
+      "position": 2279,
+      "goal": 2274,
+      "lag": 5,
+      "current_raw": 0
+    },
+    {
+      "t": 0.934973422998155,
+      "position": 2274,
+      "goal": 2270,
+      "lag": 4,
+      "current_raw": 1
+    },
+    {
+      "t": 1.0384849219990429,
+      "position": 2270,
+      "goal": 2266,
+      "lag": 4,
+      "current_raw": 0
+    },
+    {
+      "t": 1.1419759609998437,
+      "position": 2269,
+      "goal": 2262,
+      "lag": 7,
+      "current_raw": 0
+    },
+    {
+      "t": 1.2454685339980642,
+      "position": 2263,
+      "goal": 2258,
+      "lag": 5,
+      "current_raw": 1
+    },
+    {
+      "t": 1.348962919000769,
+      "position": 2257,
+      "goal": 2254,
+      "lag": 3,
+      "current_raw": 0
+    },
+    {
+      "t": 1.4524400329974014,
+      "position": 2257,
+      "goal": 2250,
+      "lag": 7,
+      "current_raw": 1
+    },
+    {
+      "t": 1.5562155329971574,
+      "position": 2251,
+      "goal": 2246,
+      "lag": 5,
+      "current_raw": 1
+    },
+    {
+      "t": 1.6601061429973925,
+      "position": 2247,
+      "goal": 2242,
+      "lag": 5,
+      "current_raw": 0
+    },
+    {
+      "t": 1.7638510870019672,
+      "position": 2242,
+      "goal": 2238,
+      "lag": 4,
+      "current_raw": 0
+    },
+    {
+      "t": 1.8676912739974796,
+      "position": 2239,
+      "goal": 2234,
+      "lag": 5,
+      "current_raw": 0
+    },
+    {
+      "t": 1.971270996000385,
+      "position": 2235,
+      "goal": 2230,
+      "lag": 5,
+      "current_raw": 1
+    },
+    {
+      "t": 2.0749725279965787,
+      "position": 2229,
+      "goal": 2226,
+      "lag": 3,
+      "current_raw": 1
+    },
+    {
+      "t": 2.178374310999061,
+      "position": 2228,
+      "goal": 2222,
+      "lag": 6,
+      "current_raw": 0
+    },
+    {
+      "t": 2.282374066999182,
+      "position": 2224,
+      "goal": 2218,
+      "lag": 6,
+      "current_raw": 0
+    },
+    {
+      "t": 2.3859696439976688,
+      "position": 2218,
+      "goal": 2214,
+      "lag": 4,
+      "current_raw": 0
+    },
+    {
+      "t": 2.4897648969999864,
+      "position": 2214,
+      "goal": 2210,
+      "lag": 4,
+      "current_raw": 0
+    },
+    {
+      "t": 2.5933879149961285,
+      "position": 2210,
+      "goal": 2206,
+      "lag": 4,
+      "current_raw": 1
+    },
+    {
+      "t": 2.697782893999829,
+      "position": 2206,
+      "goal": 2202,
+      "lag": 4,
+      "current_raw": 1
+    },
+    {
+      "t": 2.8013604279985884,
+      "position": 2203,
+      "goal": 2198,
+      "lag": 5,
+      "current_raw": 1
+    },
+    {
+      "t": 2.9050334869971266,
+      "position": 2200,
+      "goal": 2194,
+      "lag": 6,
+      "current_raw": 0
+    },
+    {
+      "t": 3.008692349998455,
+      "position": 2195,
+      "goal": 2190,
+      "lag": 5,
+      "current_raw": 0
+    },
+    {
+      "t": 3.112750268999662,
+      "position": 2191,
+      "goal": 2186,
+      "lag": 5,
+      "current_raw": 0
+    },
+    {
+      "t": 3.216199836002488,
+      "position": 2189,
+      "goal": 2182,
+      "lag": 7,
+      "current_raw": 1
+    },
+    {
+      "t": 3.3196431920005125,
+      "position": 2183,
+      "goal": 2178,
+      "lag": 5,
+      "current_raw": 0
+    },
+    {
+      "t": 3.423155274002056,
+      "position": 2179,
+      "goal": 2174,
+      "lag": 5,
+      "current_raw": 0
+    },
+    {
+      "t": 3.5269112609967124,
+      "position": 2175,
+      "goal": 2170,
+      "lag": 5,
+      "current_raw": 0
+    },
+    {
+      "t": 3.630620664000162,
+      "position": 2171,
+      "goal": 2166,
+      "lag": 5,
+      "current_raw": 0
+    },
+    {
+      "t": 3.734224482999707,
+      "position": 2167,
+      "goal": 2162,
+      "lag": 5,
+      "current_raw": 0
+    },
+    {
+      "t": 3.837976091999735,
+      "position": 2165,
+      "goal": 2158,
+      "lag": 7,
+      "current_raw": 1
+    },
+    {
+      "t": 3.9417035579972435,
+      "position": 2160,
+      "goal": 2154,
+      "lag": 6,
+      "current_raw": 1
+    },
+    {
+      "t": 4.045614967995789,
+      "position": 2156,
+      "goal": 2150,
+      "lag": 6,
+      "current_raw": 0
+    },
+    {
+      "t": 4.149196894002671,
+      "position": 2153,
+      "goal": 2146,
+      "lag": 7,
+      "current_raw": 1
+    },
+    {
+      "t": 4.253052510997804,
+      "position": 2148,
+      "goal": 2142,
+      "lag": 6,
+      "current_raw": 0
+    },
+    {
+      "t": 4.356543690999388,
+      "position": 2144,
+      "goal": 2138,
+      "lag": 6,
+      "current_raw": 1
+    },
+    {
+      "t": 4.460052112000994,
+      "position": 2140,
+      "goal": 2134,
+      "lag": 6,
+      "current_raw": 1
+    },
+    {
+      "t": 4.564257188001648,
+      "position": 2136,
+      "goal": 2130,
+      "lag": 6,
+      "current_raw": 0
+    },
+    {
+      "t": 4.667916334998154,
+      "position": 2134,
+      "goal": 2126,
+      "lag": 8,
+      "current_raw": 1
+    },
+    {
+      "t": 4.77153250399715,
+      "position": 2129,
+      "goal": 2122,
+      "lag": 7,
+      "current_raw": 1
+    },
+    {
+      "t": 4.875240650995693,
+      "position": 2125,
+      "goal": 2118,
+      "lag": 7,
+      "current_raw": 1
+    },
+    {
+      "t": 4.978679325002304,
+      "position": 2122,
+      "goal": 2114,
+      "lag": 8,
+      "current_raw": 1
+    },
+    {
+      "t": 5.082350682001561,
+      "position": 2118,
+      "goal": 2110,
+      "lag": 8,
+      "current_raw": 1
+    },
+    {
+      "t": 5.185771038995881,
+      "position": 2114,
+      "goal": 2106,
+      "lag": 8,
+      "current_raw": 0
+    },
+    {
+      "t": 5.289231479997397,
+      "position": 2109,
+      "goal": 2102,
+      "lag": 7,
+      "current_raw": 1
+    },
+    {
+      "t": 5.392648752000241,
+      "position": 2106,
+      "goal": 2098,
+      "lag": 8,
+      "current_raw": 1
+    },
+    {
+      "t": 5.496232397999847,
+      "position": 2102,
+      "goal": 2094,
+      "lag": 8,
+      "current_raw": 1
+    },
+    {
+      "t": 5.59966940600134,
+      "position": 2099,
+      "goal": 2090,
+      "lag": 9,
+      "current_raw": 1
+    },
+    {
+      "t": 5.703410800000711,
+      "position": 2094,
+      "goal": 2086,
+      "lag": 8,
+      "current_raw": 1
+    },
+    {
+      "t": 5.807088629000646,
+      "position": 2090,
+      "goal": 2082,
+      "lag": 8,
+      "current_raw": 1
+    },
+    {
+      "t": 5.910652858998219,
+      "position": 2086,
+      "goal": 2078,
+      "lag": 8,
+      "current_raw": 1
+    },
+    {
+      "t": 6.014263493998442,
+      "position": 2083,
+      "goal": 2074,
+      "lag": 9,
+      "current_raw": 1
+    },
+    {
+      "t": 6.117783230001805,
+      "position": 2079,
+      "goal": 2070,
+      "lag": 9,
+      "current_raw": 1
+    },
+    {
+      "t": 6.2213360570021905,
+      "position": 2075,
+      "goal": 2066,
+      "lag": 9,
+      "current_raw": 1
+    },
+    {
+      "t": 6.324760267998499,
+      "position": 2071,
+      "goal": 2062,
+      "lag": 9,
+      "current_raw": 2
+    },
+    {
+      "t": 6.428093953996722,
+      "position": 2067,
+      "goal": 2058,
+      "lag": 9,
+      "current_raw": 1
+    },
+    {
+      "t": 6.532656126000802,
+      "position": 2063,
+      "goal": 2054,
+      "lag": 9,
+      "current_raw": 1
+    },
+    {
+      "t": 6.636303366001812,
+      "position": 2060,
+      "goal": 2050,
+      "lag": 10,
+      "current_raw": 1
+    },
+    {
+      "t": 6.739827129000332,
+      "position": 2058,
+      "goal": 2046,
+      "lag": 12,
+      "current_raw": 1
+    },
+    {
+      "t": 6.843527625002025,
+      "position": 2053,
+      "goal": 2042,
+      "lag": 11,
+      "current_raw": 1
+    },
+    {
+      "t": 6.947158725000918,
+      "position": 2048,
+      "goal": 2038,
+      "lag": 10,
+      "current_raw": 1
+    },
+    {
+      "t": 7.050980351996259,
+      "position": 2047,
+      "goal": 2034,
+      "lag": 13,
+      "current_raw": 1
+    },
+    {
+      "t": 7.155056472001888,
+      "position": 2041,
+      "goal": 2030,
+      "lag": 11,
+      "current_raw": 2
+    },
+    {
+      "t": 7.258645791996969,
+      "position": 2036,
+      "goal": 2026,
+      "lag": 10,
+      "current_raw": 1
+    },
+    {
+      "t": 7.362687950997497,
+      "position": 2035,
+      "goal": 2022,
+      "lag": 13,
+      "current_raw": 2
+    },
+    {
+      "t": 7.466282399996999,
+      "position": 2029,
+      "goal": 2018,
+      "lag": 11,
+      "current_raw": 1
+    },
+    {
+      "t": 7.569997640996007,
+      "position": 2024,
+      "goal": 2014,
+      "lag": 10,
+      "current_raw": 1
+    },
+    {
+      "t": 7.673989436996635,
+      "position": 2024,
+      "goal": 2010,
+      "lag": 14,
+      "current_raw": 1
+    },
+    {
+      "t": 7.777450351997686,
+      "position": 2018,
+      "goal": 2006,
+      "lag": 12,
+      "current_raw": 2
+    },
+    {
+      "t": 7.880987076001475,
+      "position": 2014,
+      "goal": 2002,
+      "lag": 12,
+      "current_raw": 1
+    },
+    {
+      "t": 7.9845542359980755,
+      "position": 2012,
+      "goal": 1998,
+      "lag": 14,
+      "current_raw": 2
+    },
+    {
+      "t": 8.088384905000567,
+      "position": 2006,
+      "goal": 1994,
+      "lag": 12,
+      "current_raw": 2
+    },
+    {
+      "t": 8.191975754998566,
+      "position": 2002,
+      "goal": 1990,
+      "lag": 12,
+      "current_raw": 1
+    },
+    {
+      "t": 8.295539564998762,
+      "position": 2000,
+      "goal": 1986,
+      "lag": 14,
+      "current_raw": 3
+    },
+    {
+      "t": 8.39914221700019,
+      "position": 1995,
+      "goal": 1982,
+      "lag": 13,
+      "current_raw": 2
+    },
+    {
+      "t": 8.50285953799903,
+      "position": 1991,
+      "goal": 1978,
+      "lag": 13,
+      "current_raw": 2
+    },
+    {
+      "t": 8.608673131995602,
+      "position": 1988,
+      "goal": 1974,
+      "lag": 14,
+      "current_raw": 3
+    },
+    {
+      "t": 8.71227066499705,
+      "position": 1983,
+      "goal": 1970,
+      "lag": 13,
+      "current_raw": 2
+    },
+    {
+      "t": 8.815856105000421,
+      "position": 1979,
+      "goal": 1966,
+      "lag": 13,
+      "current_raw": 2
+    },
+    {
+      "t": 8.919247931000427,
+      "position": 1976,
+      "goal": 1962,
+      "lag": 14,
+      "current_raw": 2
+    },
+    {
+      "t": 9.02268550000008,
+      "position": 1971,
+      "goal": 1958,
+      "lag": 13,
+      "current_raw": 2
+    },
+    {
+      "t": 9.126111364996177,
+      "position": 1967,
+      "goal": 1954,
+      "lag": 13,
+      "current_raw": 2
+    },
+    {
+      "t": 9.229623277999053,
+      "position": 1965,
+      "goal": 1950,
+      "lag": 15,
+      "current_raw": 3
+    },
+    {
+      "t": 9.333145097996749,
+      "position": 1959,
+      "goal": 1946,
+      "lag": 13,
+      "current_raw": 2
+    },
+    {
+      "t": 9.436585158997332,
+      "position": 1956,
+      "goal": 1942,
+      "lag": 14,
+      "current_raw": 2
+    },
+    {
+      "t": 9.540162010998756,
+      "position": 1953,
+      "goal": 1938,
+      "lag": 15,
+      "current_raw": 3
+    },
+    {
+      "t": 9.643693678997806,
+      "position": 1949,
+      "goal": 1934,
+      "lag": 15,
+      "current_raw": 1
+    },
+    {
+      "t": 9.747363160000532,
+      "position": 1945,
+      "goal": 1930,
+      "lag": 15,
+      "current_raw": 2
+    },
+    {
+      "t": 9.851019656998687,
+      "position": 1941,
+      "goal": 1926,
+      "lag": 15,
+      "current_raw": 3
+    },
+    {
+      "t": 9.954792306001764,
+      "position": 1939,
+      "goal": 1922,
+      "lag": 17,
+      "current_raw": 3
+    },
+    {
+      "t": 10.058356733999972,
+      "position": 1934,
+      "goal": 1918,
+      "lag": 16,
+      "current_raw": 2
+    },
+    {
+      "t": 10.161902043997543,
+      "position": 1929,
+      "goal": 1914,
+      "lag": 15,
+      "current_raw": 2
+    },
+    {
+      "t": 10.265586699999403,
+      "position": 1927,
+      "goal": 1910,
+      "lag": 17,
+      "current_raw": 2
+    },
+    {
+      "t": 10.370171841997944,
+      "position": 1922,
+      "goal": 1906,
+      "lag": 16,
+      "current_raw": 3
+    },
+    {
+      "t": 10.473909913998796,
+      "position": 1918,
+      "goal": 1902,
+      "lag": 16,
+      "current_raw": 3
+    },
+    {
+      "t": 10.577400454996678,
+      "position": 1914,
+      "goal": 1898,
+      "lag": 16,
+      "current_raw": 3
+    },
+    {
+      "t": 10.680806069998653,
+      "position": 1910,
+      "goal": 1894,
+      "lag": 16,
+      "current_raw": 2
+    },
+    {
+      "t": 10.784324801999901,
+      "position": 1907,
+      "goal": 1890,
+      "lag": 17,
+      "current_raw": 3
+    },
+    {
+      "t": 10.887898554996355,
+      "position": 1903,
+      "goal": 1886,
+      "lag": 17,
+      "current_raw": 3
+    },
+    {
+      "t": 10.99152182800026,
+      "position": 1899,
+      "goal": 1882,
+      "lag": 17,
+      "current_raw": 3
+    },
+    {
+      "t": 11.095298678999825,
+      "position": 1895,
+      "goal": 1878,
+      "lag": 17,
+      "current_raw": 3
+    },
+    {
+      "t": 11.199029395997059,
+      "position": 1892,
+      "goal": 1874,
+      "lag": 18,
+      "current_raw": 2
+    },
+    {
+      "t": 11.303573999997752,
+      "position": 1889,
+      "goal": 1870,
+      "lag": 19,
+      "current_raw": 4
+    },
+    {
+      "t": 11.409077317999618,
+      "position": 1884,
+      "goal": 1866,
+      "lag": 18,
+      "current_raw": 3
+    },
+    {
+      "t": 11.512609031000466,
+      "position": 1883,
+      "goal": 1862,
+      "lag": 21,
+      "current_raw": 5
+    },
+    {
+      "t": 11.616230417996121,
+      "position": 1879,
+      "goal": 1858,
+      "lag": 21,
+      "current_raw": 3
+    },
+    {
+      "t": 11.720286047995614,
+      "position": 1874,
+      "goal": 1854,
+      "lag": 20,
+      "current_raw": 3
+    },
+    {
+      "t": 11.825217609999527,
+      "position": 1871,
+      "goal": 1850,
+      "lag": 21,
+      "current_raw": 4
+    },
+    {
+      "t": 11.928964305996487,
+      "position": 1869,
+      "goal": 1846,
+      "lag": 23,
+      "current_raw": 5
+    },
+    {
+      "t": 12.032696524001949,
+      "position": 1865,
+      "goal": 1842,
+      "lag": 23,
+      "current_raw": 5
+    },
+    {
+      "t": 12.136366437000106,
+      "position": 1861,
+      "goal": 1838,
+      "lag": 23,
+      "current_raw": 4
+    },
+    {
+      "t": 12.240221398002177,
+      "position": 1859,
+      "goal": 1834,
+      "lag": 25,
+      "current_raw": 6
+    },
+    {
+      "t": 12.34398850800062,
+      "position": 1854,
+      "goal": 1830,
+      "lag": 24,
+      "current_raw": 4
+    },
+    {
+      "t": 12.447447525002644,
+      "position": 1850,
+      "goal": 1826,
+      "lag": 24,
+      "current_raw": 3
+    },
+    {
+      "t": 12.551241814995592,
+      "position": 1847,
+      "goal": 1822,
+      "lag": 25,
+      "current_raw": 7
+    },
+    {
+      "t": 12.65566701899661,
+      "position": 1843,
+      "goal": 1818,
+      "lag": 25,
+      "current_raw": 4
+    },
+    {
+      "t": 12.759333504996903,
+      "position": 1841,
+      "goal": 1814,
+      "lag": 27,
+      "current_raw": 6
+    },
+    {
+      "t": 12.862997094998718,
+      "position": 1836,
+      "goal": 1810,
+      "lag": 26,
+      "current_raw": 5
+    },
+    {
+      "t": 12.966758686001413,
+      "position": 1833,
+      "goal": 1806,
+      "lag": 27,
+      "current_raw": 6
+    },
+    {
+      "t": 13.070219283996266,
+      "position": 1830,
+      "goal": 1802,
+      "lag": 28,
+      "current_raw": 7
+    },
+    {
+      "t": 13.17370351399586,
+      "position": 1826,
+      "goal": 1798,
+      "lag": 28,
+      "current_raw": 6
+    },
+    {
+      "t": 13.277229359999183,
+      "position": 1824,
+      "goal": 1794,
+      "lag": 30,
+      "current_raw": 7
+    },
+    {
+      "t": 13.380866088999028,
+      "position": 1820,
+      "goal": 1790,
+      "lag": 30,
+      "current_raw": 9
+    },
+    {
+      "t": 13.484749017996364,
+      "position": 1817,
+      "goal": 1786,
+      "lag": 31,
+      "current_raw": 10
+    },
+    {
+      "t": 13.588901128998259,
+      "position": 1813,
+      "goal": 1782,
+      "lag": 31,
+      "current_raw": 10
+    },
+    {
+      "t": 13.692558565999207,
+      "position": 1813,
+      "goal": 1778,
+      "lag": 35,
+      "current_raw": 13
+    },
+    {
+      "t": 13.796454648996587,
+      "position": 1811,
+      "goal": 1774,
+      "lag": 37,
+      "current_raw": 9
+    },
+    {
+      "t": 13.899917959999584,
+      "position": 1809,
+      "goal": 1770,
+      "lag": 39,
+      "current_raw": 10
+    },
+    {
+      "t": 14.003386480995687,
+      "position": 1808,
+      "goal": 1766,
+      "lag": 42,
+      "current_raw": 11
+    },
+    {
+      "t": 14.106737615002203,
+      "position": 1805,
+      "goal": 1766,
+      "lag": 39,
+      "current_raw": 11
+    },
+    {
+      "t": 14.210416788999282,
+      "position": 1805,
+      "goal": 1762,
+      "lag": 43,
+      "current_raw": 9
+    },
+    {
+      "t": 14.313828302998445,
+      "position": 1805,
+      "goal": 1762,
+      "lag": 43,
+      "current_raw": 10
+    },
+    {
+      "t": 14.417962949002685,
+      "position": 1805,
+      "goal": 1762,
+      "lag": 43,
+      "current_raw": 10
+    },
+    {
+      "t": 14.521125257997483,
+      "position": 1805,
+      "goal": 1762,
+      "lag": 43,
+      "current_raw": 13
+    },
+    {
+      "t": 14.625020726998628,
+      "position": 1805,
+      "goal": 1762,
+      "lag": 43,
+      "current_raw": 14
+    },
+    {
+      "t": 14.72844578600052,
+      "position": 1805,
+      "goal": 1762,
+      "lag": 43,
+      "current_raw": 11
+    },
+    {
+      "t": 14.83170693500142,
+      "position": 1805,
+      "goal": 1762,
+      "lag": 43,
+      "current_raw": 12
+    },
+    {
+      "t": 14.934909468000114,
+      "position": 1805,
+      "goal": 1762,
+      "lag": 43,
+      "current_raw": 9
+    },
+    {
+      "t": 15.038152522000019,
+      "position": 1805,
+      "goal": 1762,
+      "lag": 43,
+      "current_raw": 10
+    },
+    {
+      "t": 15.141470893002406,
+      "position": 1805,
+      "goal": 1762,
+      "lag": 43,
+      "current_raw": 10
+    },
+    {
+      "t": 15.244767354000942,
+      "position": 1805,
+      "goal": 1762,
+      "lag": 43,
+      "current_raw": 10
+    }
+  ],
+  "lift_verified": false,
+  "reference_inspection": "1207/run/deeper_retry_ready/inspection.json",
+  "before": {
+    "shoulder_pan": 2195,
+    "shoulder_lift": 1917,
+    "elbow_flex": 2174,
+    "wrist_flex": 2881,
+    "wrist_roll": 2074,
+    "gripper": 2302
+  },
+  "previous_torque_limit": 150,
+  "closed_margin_ticks": 20,
+  "repeat_target": 1745,
+  "result": "resistance_detected_contact_unverified",
+  "final_goal": 1762,
+  "after": {
+    "shoulder_pan": 2197,
+    "shoulder_lift": 1915,
+    "elbow_flex": 2171,
+    "wrist_flex": 2876,
+    "wrist_roll": 2073,
+    "gripper": 1805
+  },
+  "final_current_raw": 11,
+  "final_load_raw": 150
+}

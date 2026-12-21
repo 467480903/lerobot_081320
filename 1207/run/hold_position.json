@@ -1,0 +1,45 @@
+{
+  "enabled": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll",
+    "gripper"
+  ],
+  "intent": "hold_measured_position_only",
+  "before": {
+    "shoulder_pan": 2193,
+    "shoulder_lift": 1959,
+    "elbow_flex": 2166,
+    "wrist_flex": 2881,
+    "wrist_roll": 2074,
+    "gripper": 2307
+  },
+  "goals": {
+    "shoulder_pan": 2193,
+    "shoulder_lift": 1959,
+    "elbow_flex": 2166,
+    "wrist_flex": 2881,
+    "wrist_roll": 2074,
+    "gripper": 2307
+  },
+  "after": {
+    "shoulder_pan": 2193,
+    "shoulder_lift": 1959,
+    "elbow_flex": 2166,
+    "wrist_flex": 2881,
+    "wrist_roll": 2074,
+    "gripper": 2307
+  },
+  "max_error_ticks": 0,
+  "hold_verified": true,
+  "torque": {
+    "shoulder_pan": 1,
+    "shoulder_lift": 1,
+    "elbow_flex": 1,
+    "wrist_flex": 1,
+    "wrist_roll": 1,
+    "gripper": 1
+  }
+}

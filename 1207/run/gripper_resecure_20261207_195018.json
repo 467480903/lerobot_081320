@@ -1,0 +1,57 @@
+{
+  "samples": [
+    {
+      "t": 0.0030080910000833683,
+      "position": 1753,
+      "goal": 1745,
+      "lag": 8,
+      "current_raw": 1
+    },
+    {
+      "t": 0.10663788899546489,
+      "position": 1750,
+      "goal": 1741,
+      "lag": 9,
+      "current_raw": 1
+    },
+    {
+      "t": 0.21015890299895545,
+      "position": 1750,
+      "goal": 1737,
+      "lag": 13,
+      "current_raw": 2
+    },
+    {
+      "t": 0.31367285299347714,
+      "position": 1748,
+      "goal": 1735,
+      "lag": 13,
+      "current_raw": 2
+    }
+  ],
+  "lift_verified": false,
+  "reference_inspection": "1207/run/second_lift_mid/inspection.json",
+  "before": {
+    "shoulder_pan": 2195,
+    "shoulder_lift": 1825,
+    "elbow_flex": 2175,
+    "wrist_flex": 2880,
+    "wrist_roll": 2074,
+    "gripper": 1753
+  },
+  "previous_torque_limit": 150,
+  "closed_margin_ticks": 10,
+  "additional_closure_limit_ticks": 10,
+  "result": "bounded_additional_closure_complete",
+  "final_goal": 1735,
+  "after": {
+    "shoulder_pan": 2195,
+    "shoulder_lift": 1825,
+    "elbow_flex": 2175,
+    "wrist_flex": 2880,
+    "wrist_roll": 2074,
+    "gripper": 1748
+  },
+  "final_current_raw": 2,
+  "final_load_raw": 64
+}

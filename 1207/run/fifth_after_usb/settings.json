@@ -1,0 +1,62 @@
+{
+  "shoulder_pan": {
+    "Goal_Position": 2194,
+    "Torque_Enable": 1,
+    "P_Coefficient": 16,
+    "Torque_Limit": 1000,
+    "Goal_Velocity": 30,
+    "Acceleration": 5,
+    "Operating_Mode": 0,
+    "Status": 0
+  },
+  "shoulder_lift": {
+    "Goal_Position": 1776,
+    "Torque_Enable": 1,
+    "P_Coefficient": 32,
+    "Torque_Limit": 1000,
+    "Goal_Velocity": 30,
+    "Acceleration": 5,
+    "Operating_Mode": 0,
+    "Status": 0
+  },
+  "elbow_flex": {
+    "Goal_Position": 2171,
+    "Torque_Enable": 1,
+    "P_Coefficient": 16,
+    "Torque_Limit": 1000,
+    "Goal_Velocity": 30,
+    "Acceleration": 5,
+    "Operating_Mode": 0,
+    "Status": 0
+  },
+  "wrist_flex": {
+    "Goal_Position": 2876,
+    "Torque_Enable": 1,
+    "P_Coefficient": 16,
+    "Torque_Limit": 1000,
+    "Goal_Velocity": 30,
+    "Acceleration": 5,
+    "Operating_Mode": 0,
+    "Status": 0
+  },
+  "wrist_roll": {
+    "Goal_Position": 2073,
+    "Torque_Enable": 1,
+    "P_Coefficient": 16,
+    "Torque_Limit": 1000,
+    "Goal_Velocity": 30,
+    "Acceleration": 5,
+    "Operating_Mode": 0,
+    "Status": 0
+  },
+  "gripper": {
+    "Goal_Position": 1745,
+    "Torque_Enable": 1,
+    "P_Coefficient": 16,
+    "Torque_Limit": 150,
+    "Goal_Velocity": 50,
+    "Acceleration": 5,
+    "Operating_Mode": 0,
+    "Status": 0
+  }
+}

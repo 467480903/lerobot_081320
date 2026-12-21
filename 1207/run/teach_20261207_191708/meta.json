@@ -1,0 +1,69 @@
+{
+  "created_utc": "2026-12-07T11:17:08.808977+00:00",
+  "purpose": "manual approach teaching; gripper stays open around bag at endpoint",
+  "calibration": {
+    "shoulder_pan": {
+      "id": 1,
+      "drive_mode": 0,
+      "homing_offset": 340,
+      "range_min": 761,
+      "range_max": 3437
+    },
+    "shoulder_lift": {
+      "id": 2,
+      "drive_mode": 0,
+      "homing_offset": -931,
+      "range_min": 839,
+      "range_max": 2979
+    },
+    "elbow_flex": {
+      "id": 3,
+      "drive_mode": 0,
+      "homing_offset": 901,
+      "range_min": 995,
+      "range_max": 3163
+    },
+    "wrist_flex": {
+      "id": 4,
+      "drive_mode": 0,
+      "homing_offset": -1492,
+      "range_min": 923,
+      "range_max": 3093
+    },
+    "wrist_roll": {
+      "id": 5,
+      "drive_mode": 0,
+      "homing_offset": 1337,
+      "range_min": 0,
+      "range_max": 4095
+    },
+    "gripper": {
+      "id": 6,
+      "drive_mode": 0,
+      "homing_offset": -193,
+      "range_min": 1725,
+      "range_max": 3186
+    }
+  },
+  "nominal_hz": 20,
+  "complete": true,
+  "torque_disabled": true,
+  "position_commands_sent": false,
+  "frames": 1546,
+  "initial_raw": {
+    "shoulder_pan": 2060,
+    "shoulder_lift": 1985,
+    "elbow_flex": 2223,
+    "wrist_flex": 1990,
+    "wrist_roll": 2075,
+    "gripper": 1745
+  },
+  "final_raw": {
+    "shoulder_pan": 2193,
+    "shoulder_lift": 1959,
+    "elbow_flex": 2165,
+    "wrist_flex": 2881,
+    "wrist_roll": 2074,
+    "gripper": 2306
+  }
+}

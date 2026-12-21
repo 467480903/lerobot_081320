@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-12-07T19:37:35.022807+08:00",
+  "result": "bag_lifted_clear_of_cylinder",
+  "operator_confirmation": "已全部离开，保持这样即可",
+  "holding_torque_enabled": true,
+  "hold_check": "raised_hold_verification.json",
+  "final_inspection": "lift_final_check/inspection.json",
+  "full_autonomous_visual_grasp": false
+}

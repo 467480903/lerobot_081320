@@ -1,0 +1,22 @@
+[
+  {
+    "device": "/dev/video3",
+    "ok": true,
+    "path": "1207/run/video3.jpg",
+    "shape": [
+      720,
+      1280,
+      3
+    ]
+  },
+  {
+    "device": "/dev/video5",
+    "ok": true,
+    "path": "1207/run/video5.jpg",
+    "shape": [
+      720,
+      1280,
+      3
+    ]
+  }
+]

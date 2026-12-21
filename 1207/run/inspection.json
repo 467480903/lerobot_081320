@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-12-07T10:59:57.280743+00:00",
+  "motor_writes": false,
+  "cameras": {
+    "global": {
+      "device": "/dev/v4l/by-id/usb-DE475C4A_P050303_SN0002_2K_USB_Camera_DE475C4A_P050303_SN0002-video-index0",
+      "image": "/home/wxf/lerobot/lerobot/1207/run/global.jpg"
+    },
+    "wrist": {
+      "device": "/dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._USB2.0_CAM1_USB2.0_CAM1-video-index0",
+      "image": "/home/wxf/lerobot/lerobot/1207/run/wrist.jpg"
+    }
+  },
+  "motors": {
+    "shoulder_pan": {
+      "id": 1,
+      "model": 777,
+      "range_min": 1047,
+      "range_max": 3048,
+      "homing_offset": 108,
+      "torque_enabled": 0,
+      "position": 2288,
+      "voltage_raw": 122,
+      "temperature": 30,
+      "status": 0,
+      "within_stored_limits": true
+    },
+    "shoulder_lift": {
+      "id": 2,
+      "model": 777,
+      "range_min": 897,
+      "range_max": 3197,
+      "homing_offset": -980,
+      "torque_enabled": 0,
+      "position": 893,
+      "voltage_raw": 123,
+      "temperature": 29,
+      "status": 0,
+      "within_stored_limits": false
+    },
+    "elbow_flex": {
+      "id": 3,
+      "model": 777,
+      "range_min": 951,
+      "range_max": 3144,
+      "homing_offset": 944,
+      "torque_enabled": 0,
+      "position": 3143,
+      "voltage_raw": 124,
+      "temperature": 31,
+      "status": 0,
+      "within_stored_limits": true
+    },
+    "wrist_flex": {
+      "id": 4,
+      "model": 777,
+      "range_min": 975,
+      "range_max": 3119,
+      "homing_offset": -1686,
+      "torque_enabled": 0,
+      "position": 2832,
+      "voltage_raw": 124,
+      "temperature": 30,
+      "status": 0,
+      "within_stored_limits": true
+    },
+    "wrist_roll": {
+      "id": 5,
+      "model": 777,
+      "range_min": 425,
+      "range_max": 3670,
+      "homing_offset": 1348,
+      "torque_enabled": 0,
+      "position": 2035,
+      "voltage_raw": 124,
+      "temperature": 30,
+      "status": 0,
+      "within_stored_limits": true
+    },
+    "gripper": {
+      "id": 6,
+      "model": 777,
+      "range_min": 1317,
+      "range_max": 2777,
+      "homing_offset": 221,
+      "torque_enabled": 0,
+      "position": 1326,
+      "voltage_raw": 123,
+      "temperature": 32,
+      "status": 0,
+      "within_stored_limits": true
+    }
+  },
+  "matching_calibration_files": [],
+  "grasp_executed": false
+}

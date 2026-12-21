@@ -1,0 +1,140 @@
+{
+  "samples": [
+    {
+      "t": 0.004527696997683961,
+      "position": 1927,
+      "goal": 1919,
+      "lag": 8,
+      "current_raw": 1
+    },
+    {
+      "t": 0.1089662189988303,
+      "position": 1922,
+      "goal": 1915,
+      "lag": 7,
+      "current_raw": 0
+    },
+    {
+      "t": 0.21226102999935392,
+      "position": 1918,
+      "goal": 1911,
+      "lag": 7,
+      "current_raw": 1
+    },
+    {
+      "t": 0.31572677600343013,
+      "position": 1915,
+      "goal": 1907,
+      "lag": 8,
+      "current_raw": 1
+    },
+    {
+      "t": 0.41902401900006225,
+      "position": 1911,
+      "goal": 1903,
+      "lag": 8,
+      "current_raw": 1
+    },
+    {
+      "t": 0.5225075929993181,
+      "position": 1906,
+      "goal": 1899,
+      "lag": 7,
+      "current_raw": 1
+    },
+    {
+      "t": 0.6258998460034491,
+      "position": 1905,
+      "goal": 1895,
+      "lag": 10,
+      "current_raw": 2
+    },
+    {
+      "t": 0.7300884100041003,
+      "position": 1900,
+      "goal": 1891,
+      "lag": 9,
+      "current_raw": 1
+    },
+    {
+      "t": 0.8334718999976758,
+      "position": 1897,
+      "goal": 1887,
+      "lag": 10,
+      "current_raw": 1
+    },
+    {
+      "t": 0.9368682470012573,
+      "position": 1893,
+      "goal": 1883,
+      "lag": 10,
+      "current_raw": 1
+    },
+    {
+      "t": 1.0404112850010279,
+      "position": 1889,
+      "goal": 1879,
+      "lag": 10,
+      "current_raw": 1
+    },
+    {
+      "t": 1.1437435800035018,
+      "position": 1885,
+      "goal": 1875,
+      "lag": 10,
+      "current_raw": 1
+    },
+    {
+      "t": 1.2473144219984533,
+      "position": 1881,
+      "goal": 1871,
+      "lag": 10,
+      "current_raw": 1
+    },
+    {
+      "t": 1.3505999550034176,
+      "position": 1879,
+      "goal": 1867,
+      "lag": 12,
+      "current_raw": 2
+    },
+    {
+      "t": 1.4539459770021494,
+      "position": 1874,
+      "goal": 1863,
+      "lag": 11,
+      "current_raw": 1
+    },
+    {
+      "t": 1.5574606259979191,
+      "position": 1870,
+      "goal": 1859,
+      "lag": 11,
+      "current_raw": 1
+    }
+  ],
+  "lift_verified": false,
+  "reference_inspection": "1207/run/lift_second_check/inspection.json",
+  "before": {
+    "shoulder_pan": 2195,
+    "shoulder_lift": 1873,
+    "elbow_flex": 2173,
+    "wrist_flex": 2880,
+    "wrist_roll": 2074,
+    "gripper": 1927
+  },
+  "previous_torque_limit": 150,
+  "additional_closure_limit_ticks": 60,
+  "result": "bounded_additional_closure_complete",
+  "final_goal": 1859,
+  "after": {
+    "shoulder_pan": 2195,
+    "shoulder_lift": 1873,
+    "elbow_flex": 2173,
+    "wrist_flex": 2880,
+    "wrist_roll": 2074,
+    "gripper": 1869
+  },
+  "final_current_raw": 2,
+  "final_load_raw": 52
+}

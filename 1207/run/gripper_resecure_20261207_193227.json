@@ -1,0 +1,175 @@
+{
+  "samples": [
+    {
+      "t": 0.0027887070027645677,
+      "position": 1869,
+      "goal": 1859,
+      "lag": 10,
+      "current_raw": 1
+    },
+    {
+      "t": 0.10653937100141775,
+      "position": 1868,
+      "goal": 1855,
+      "lag": 13,
+      "current_raw": 1
+    },
+    {
+      "t": 0.21116096000332618,
+      "position": 1863,
+      "goal": 1851,
+      "lag": 12,
+      "current_raw": 2
+    },
+    {
+      "t": 0.3150428510052734,
+      "position": 1859,
+      "goal": 1847,
+      "lag": 12,
+      "current_raw": 2
+    },
+    {
+      "t": 0.4186089240029105,
+      "position": 1857,
+      "goal": 1843,
+      "lag": 14,
+      "current_raw": 2
+    },
+    {
+      "t": 0.5222515440036659,
+      "position": 1852,
+      "goal": 1839,
+      "lag": 13,
+      "current_raw": 1
+    },
+    {
+      "t": 0.6256753490015399,
+      "position": 1849,
+      "goal": 1835,
+      "lag": 14,
+      "current_raw": 2
+    },
+    {
+      "t": 0.7291109210054856,
+      "position": 1845,
+      "goal": 1831,
+      "lag": 14,
+      "current_raw": 2
+    },
+    {
+      "t": 0.8328517879999708,
+      "position": 1841,
+      "goal": 1827,
+      "lag": 14,
+      "current_raw": 2
+    },
+    {
+      "t": 0.9362637640006142,
+      "position": 1838,
+      "goal": 1823,
+      "lag": 15,
+      "current_raw": 2
+    },
+    {
+      "t": 1.03973713900632,
+      "position": 1835,
+      "goal": 1819,
+      "lag": 16,
+      "current_raw": 2
+    },
+    {
+      "t": 1.1431273950001923,
+      "position": 1832,
+      "goal": 1815,
+      "lag": 17,
+      "current_raw": 2
+    },
+    {
+      "t": 1.2467227529996308,
+      "position": 1828,
+      "goal": 1811,
+      "lag": 17,
+      "current_raw": 3
+    },
+    {
+      "t": 1.3503940390000935,
+      "position": 1823,
+      "goal": 1807,
+      "lag": 16,
+      "current_raw": 3
+    },
+    {
+      "t": 1.4541172970057232,
+      "position": 1822,
+      "goal": 1803,
+      "lag": 19,
+      "current_raw": 3
+    },
+    {
+      "t": 1.5584359150016098,
+      "position": 1818,
+      "goal": 1799,
+      "lag": 19,
+      "current_raw": 3
+    },
+    {
+      "t": 1.6622482520033373,
+      "position": 1814,
+      "goal": 1795,
+      "lag": 19,
+      "current_raw": 3
+    },
+    {
+      "t": 1.7675901760012493,
+      "position": 1811,
+      "goal": 1791,
+      "lag": 20,
+      "current_raw": 4
+    },
+    {
+      "t": 1.872192681003071,
+      "position": 1808,
+      "goal": 1787,
+      "lag": 21,
+      "current_raw": 4
+    },
+    {
+      "t": 1.9757646770012798,
+      "position": 1806,
+      "goal": 1783,
+      "lag": 23,
+      "current_raw": 4
+    },
+    {
+      "t": 2.0793420190020697,
+      "position": 1802,
+      "goal": 1779,
+      "lag": 23,
+      "current_raw": 7
+    }
+  ],
+  "lift_verified": false,
+  "reference_inspection": "1207/run/resecure_check/inspection.json",
+  "before": {
+    "shoulder_pan": 2195,
+    "shoulder_lift": 1873,
+    "elbow_flex": 2173,
+    "wrist_flex": 2880,
+    "wrist_roll": 2074,
+    "gripper": 1869
+  },
+  "previous_torque_limit": 150,
+  "additional_closure_limit_ticks": 80,
+  "result": "bounded_additional_closure_complete",
+  "final_goal": 1779,
+  "after": {
+    "shoulder_pan": 2195,
+    "shoulder_lift": 1871,
+    "elbow_flex": 2173,
+    "wrist_flex": 2880,
+    "wrist_roll": 2074,
+    "gripper": 1801
+  },
+  "final_current_raw": 4,
+  "final_load_raw": 100
+}

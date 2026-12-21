@@ -1,0 +1,1552 @@
+{
+  "samples": [
+    {
+      "t": 0.0,
+      "goal": 1885,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1911,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1935
+      },
+      "load": 116
+    },
+    {
+      "t": 0.104,
+      "goal": 1882,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1909,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1935
+      },
+      "load": 112
+    },
+    {
+      "t": 0.207,
+      "goal": 1882,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1935
+      },
+      "load": 116
+    },
+    {
+      "t": 0.31,
+      "goal": 1882,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 116
+    },
+    {
+      "t": 0.414,
+      "goal": 1882,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 116
+    },
+    {
+      "t": 0.518,
+      "goal": 1879,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 128
+    },
+    {
+      "t": 0.621,
+      "goal": 1879,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 128
+    },
+    {
+      "t": 0.724,
+      "goal": 1879,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 128
+    },
+    {
+      "t": 0.828,
+      "goal": 1879,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 128
+    },
+    {
+      "t": 0.932,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 1.035,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 1.138,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 1.241,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 1.345,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 1.448,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 1.551,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 1.654,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 1.758,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 1.861,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 1.964,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 2.068,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 2.171,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 2.274,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 2.378,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 2.481,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 2.585,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 2.688,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 2.791,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 2.894,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 2.998,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 3.104,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 3.207,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 3.31,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 3.414,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 3.517,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 3.621,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 3.724,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 3.827,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 3.933,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 4.036,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 4.14,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 4.243,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 4.346,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 4.449,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 4.553,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 4.656,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 4.759,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 4.862,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 4.965,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 5.069,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 5.172,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 5.275,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 5.379,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 5.482,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 5.585,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 5.688,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 5.791,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 5.895,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 5.998,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 6.101,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 6.205,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 6.308,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 6.411,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 6.514,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 6.618,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 6.721,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 6.824,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 6.928,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 7.031,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 7.134,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 7.237,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 7.34,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 7.443,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 7.548,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 7.651,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 7.754,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 7.858,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 7.961,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 8.064,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 8.167,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 8.27,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 8.375,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 8.478,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 8.582,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 8.685,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 8.789,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 8.892,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 8.995,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 9.098,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 9.201,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 9.305,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 9.408,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 9.512,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 9.615,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 9.718,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 9.822,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 9.925,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 10.028,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 10.131,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 10.235,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 10.338,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 10.441,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 10.545,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 10.648,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 10.751,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 10.854,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 10.958,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 11.061,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 11.164,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 11.268,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 11.372,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 11.476,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 11.58,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 11.683,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 11.786,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 11.892,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    },
+    {
+      "t": 11.995,
+      "goal": 1876,
+      "actual": {
+        "shoulder_pan": 2195,
+        "shoulder_lift": 1908,
+        "elbow_flex": 2172,
+        "wrist_flex": 2876,
+        "wrist_roll": 2073,
+        "gripper": 1933
+      },
+      "load": 140
+    }
+  ],
+  "completed": false,
+  "target": 1860,
+  "before": {
+    "shoulder_pan": 2195,
+    "shoulder_lift": 1911,
+    "elbow_flex": 2172,
+    "wrist_flex": 2876,
+    "wrist_roll": 2073,
+    "gripper": 1935
+  },
+  "previous_goals": {
+    "shoulder_pan": 2194,
+    "shoulder_lift": 1885,
+    "elbow_flex": 2171,
+    "wrist_flex": 2876,
+    "wrist_roll": 2073,
+    "gripper": 1919
+  },
+  "error": "No sufficient progress within time limit",
+  "stopped_at": {
+    "shoulder_pan": 2195,
+    "shoulder_lift": 1908,
+    "elbow_flex": 2172,
+    "wrist_flex": 2876,
+    "wrist_roll": 2073,
+    "gripper": 1933
+  }
+}
